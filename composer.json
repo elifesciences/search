@@ -41,7 +41,7 @@
         "symfony/http-kernel": "^5.0",
         "symfony/monolog-bridge": "^5.1",
         "symfony/psr-http-message-bridge": "^2.0",
-        "symfony/serializer": "^3.4",
+        "symfony/serializer": "^5.0",
         "symfony/yaml": "^4.4",
         "willdurand/negotiation": "^3.1"
     },
